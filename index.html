@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<!-- saved from url=(0012)about:srcdoc -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Alex Morgan — Graphic Designer</title>
+<script src="https://cdn.tailwindcss.com/"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com/">
+<link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700;9..144,800&amp;display=swap" rel="stylesheet">
+<style>
+  :root {
+    --ink: #0a0a0a;
+    --ink-soft: #1a1a1a;
+    --paper: #f5f3ee;
+    --paper-soft: #ebe8e0;
+    --muted: #6b6b6b;
+  }
+  * { -webkit-font-smoothing: antialiased; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: 'Inter', sans-serif;
+    background: var(--paper);
+    color: var(--ink);
+    overflow-x: hidden;
+  }
+  .serif { font-family: 'Fraunces', serif; letter-spacing: -0.02em; }
+  .grain {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: 100;
+    opacity: 0.06;
+    mix-blend-mode: multiply;
+    background-image: url("data:image/svg+xml;utf8,<svg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='3' stitchTiles='stitch'/></filter><rect width='100%25' height='100%25' filter='url(%23n)'/></svg>");
+  }
+  .marquee {
+    display: flex;
+    overflow: hidden;
+    gap: 3rem;
+    white-space: nowrap;
+  }
+  .marquee-track {
+    display: flex;
+    gap: 3rem;
+    animation: scroll 30s linear infinite;
+  }
+  @keyframes scroll {
+    from { transform: translateX(0); }
+    to { transform: translateX(-50%); }
+  }
+  .reveal {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: all 1s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+  .reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  .hover-grow {
+    transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+  .hover-grow:hover { transform: scale(1.02); }
+  .project-card {
+    transition: all 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+  .project-card:hover .project-img { transform: scale(1.05); }
+  .project-card:hover .arrow { transform: translate(4px, -4px); }
+  .project-img {
+    transition: transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+  .arrow {
+    transition: transform 0.4s ease;
+    display: inline-block;
+  }
+  .nav-link {
+    position: relative;
+  }
+  .nav-link::after {
+    content: '';
+    position: absolute;
+    bottom: -4px;
+    left: 0;
+    width: 0;
+    height: 1px;
+    background: var(--ink);
+    transition: width 0.4s ease;
+  }
+  .nav-link:hover::after { width: 100%; }
+  .btn-primary {
+    background: var(--ink);
+    color: var(--paper);
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+  }
+  .btn-primary::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: var(--paper);
+    transform: translateY(100%);
+    transition: transform 0.4s ease;
+  }
+  .btn-primary:hover::before { transform: translateY(0); }
+  .btn-primary:hover { color: var(--ink); border: 1px solid var(--ink); }
+  .btn-primary span { position: relative; z-index: 1; }
+  
+  .hero-headline { line-height: 0.9; }
+  .blob {
+    background: var(--ink);
+    border-radius: 50%;
+    filter: blur(80px);
+    opacity: 0.08;
+  }
+  .cursor-dot {
+    position: fixed;
+    width: 8px;
+    height: 8px;
+    background: var(--ink);
+    border-radius: 50%;
+    pointer-events: none;
+    z-index: 9999;
+    transition: transform 0.15s ease;
+    mix-blend-mode: difference;
+    display: none;
+  }
+  @media (min-width: 1024px) {
+    .cursor-dot { display: block; }
+  }
+  .ticker-text { font-family: 'Fraunces', serif; }
+</style>
+<style>*, ::before, ::after{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/* ! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com */*,::after,::before{box-sizing:border-box;border-width:0;border-style:solid;border-color:#e5e7eb}::after,::before{--tw-content:''}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;tab-size:4;font-family:ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0;padding:0}legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.visible{visibility:visible}.fixed{position:fixed}.absolute{position:absolute}.relative{position:relative}.inset-0{inset:0px}.-bottom-40{bottom:-10rem}.-left-20{left:-5rem}.-right-32{right:-8rem}.bottom-6{bottom:1.5rem}.left-0{left:0px}.left-6{left:1.5rem}.right-0{right:0px}.top-0{top:0px}.top-20{top:5rem}.z-50{z-index:50}.col-span-1{grid-column:span 1 / span 1}.col-span-11{grid-column:span 11 / span 11}.col-span-5{grid-column:span 5 / span 5}.-mx-4{margin-left:-1rem;margin-right:-1rem}.mx-auto{margin-left:auto;margin-right:auto}.mb-10{margin-bottom:2.5rem}.mb-12{margin-bottom:3rem}.mb-16{margin-bottom:4rem}.mb-2{margin-bottom:0.5rem}.mb-3{margin-bottom:0.75rem}.mb-4{margin-bottom:1rem}.mb-6{margin-bottom:1.5rem}.mb-8{margin-bottom:2rem}.mt-12{margin-top:3rem}.mt-2{margin-top:0.5rem}.mt-20{margin-top:5rem}.flex{display:flex}.grid{display:grid}.hidden{display:none}.aspect-\[16\/10\]{aspect-ratio:16/10}.aspect-\[4\/5\]{aspect-ratio:4/5}.h-10{height:2.5rem}.h-12{height:3rem}.h-2{height:0.5rem}.h-2\/3{height:66.666667%}.h-\[400px\]{height:400px}.h-\[500px\]{height:500px}.h-full{height:100%}.min-h-screen{min-height:100vh}.w-10{width:2.5rem}.w-12{width:3rem}.w-2{width:0.5rem}.w-2\/3{width:66.666667%}.w-\[400px\]{width:400px}.w-\[500px\]{width:500px}.w-full{width:100%}.max-w-3xl{max-width:48rem}.max-w-5xl{max-width:64rem}.max-w-7xl{max-width:80rem}.max-w-md{max-width:28rem}@keyframes pulse{50%{opacity:.5}}.animate-pulse{animation:pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite}.cursor-pointer{cursor:pointer}.grid-cols-1{grid-template-columns:repeat(1, minmax(0, 1fr))}.grid-cols-12{grid-template-columns:repeat(12, minmax(0, 1fr))}.grid-cols-3{grid-template-columns:repeat(3, minmax(0, 1fr))}.flex-col{flex-direction:column}.items-start{align-items:flex-start}.items-end{align-items:flex-end}.items-center{align-items:center}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-10{gap:2.5rem}.gap-12{gap:3rem}.gap-3{gap:0.75rem}.gap-4{gap:1rem}.gap-6{gap:1.5rem}.gap-8{gap:2rem}.-space-x-3 > :not([hidden]) ~ :not([hidden]){--tw-space-x-reverse:0;margin-right:calc(-0.75rem * var(--tw-space-x-reverse));margin-left:calc(-0.75rem * calc(1 - var(--tw-space-x-reverse)))}.space-y-1 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.25rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.25rem * var(--tw-space-y-reverse))}.space-y-6 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.5rem * var(--tw-space-y-reverse))}.overflow-hidden{overflow:hidden}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:0.5rem}.border{border-width:1px}.border-2{border-width:2px}.border-y{border-top-width:1px;border-bottom-width:1px}.border-b{border-bottom-width:1px}.border-t{border-top-width:1px}.border-\[\#f5f3ee\]{--tw-border-opacity:1;border-color:rgb(245 243 238 / var(--tw-border-opacity, 1))}.border-black{--tw-border-opacity:1;border-color:rgb(0 0 0 / var(--tw-border-opacity, 1))}.border-black\/10{border-color:rgb(0 0 0 / 0.1)}.border-black\/5{border-color:rgb(0 0 0 / 0.05)}.bg-\[\#0a0a0a\]{--tw-bg-opacity:1;background-color:rgb(10 10 10 / var(--tw-bg-opacity, 1))}.bg-\[\#1a1a1a\]{--tw-bg-opacity:1;background-color:rgb(26 26 26 / var(--tw-bg-opacity, 1))}.bg-\[\#2a2a2a\]{--tw-bg-opacity:1;background-color:rgb(42 42 42 / var(--tw-bg-opacity, 1))}.bg-\[\#3a3a3a\]{--tw-bg-opacity:1;background-color:rgb(58 58 58 / var(--tw-bg-opacity, 1))}.bg-\[\#6b6b6b\]{--tw-bg-opacity:1;background-color:rgb(107 107 107 / var(--tw-bg-opacity, 1))}.bg-\[\#ebe8e0\]{--tw-bg-opacity:1;background-color:rgb(235 232 224 / var(--tw-bg-opacity, 1))}.bg-\[\#f5f3ee\]{--tw-bg-opacity:1;background-color:rgb(245 243 238 / var(--tw-bg-opacity, 1))}.bg-\[\#f5f3ee\]\/20{background-color:rgb(245 243 238 / 0.2)}.bg-\[\#f5f3ee\]\/70{background-color:rgb(245 243 238 / 0.7)}.bg-black{--tw-bg-opacity:1;background-color:rgb(0 0 0 / var(--tw-bg-opacity, 1))}.px-4{padding-left:1rem;padding-right:1rem}.px-6{padding-left:1.5rem;padding-right:1.5rem}.py-10{padding-top:2.5rem;padding-bottom:2.5rem}.py-2{padding-top:0.5rem;padding-bottom:0.5rem}.py-24{padding-top:6rem;padding-bottom:6rem}.py-6{padding-top:1.5rem;padding-bottom:1.5rem}.py-8{padding-top:2rem;padding-bottom:2rem}.pb-20{padding-bottom:5rem}.pt-12{padding-top:3rem}.pt-40{padding-top:10rem}.text-left{text-align:left}.text-center{text-align:center}.text-right{text-align:right}.text-2xl{font-size:1.5rem;line-height:2rem}.text-3xl{font-size:1.875rem;line-height:2.25rem}.text-4xl{font-size:2.25rem;line-height:2.5rem}.text-5xl{font-size:3rem;line-height:1}.text-6xl{font-size:3.75rem;line-height:1}.text-\[14vw\]{font-size:14vw}.text-base{font-size:1rem;line-height:1.5rem}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:0.875rem;line-height:1.25rem}.text-xl{font-size:1.25rem;line-height:1.75rem}.text-xs{font-size:0.75rem;line-height:1rem}.font-medium{font-weight:500}.font-normal{font-weight:400}.font-semibold{font-weight:600}.uppercase{text-transform:uppercase}.italic{font-style:italic}.leading-none{line-height:1}.leading-relaxed{line-height:1.625}.leading-tight{line-height:1.25}.tracking-wider{letter-spacing:0.05em}.tracking-widest{letter-spacing:0.1em}.text-\[\#f5f3ee\]{--tw-text-opacity:1;color:rgb(245 243 238 / var(--tw-text-opacity, 1))}.text-\[\#f5f3ee\]\/30{color:rgb(245 243 238 / 0.3)}.underline{-webkit-text-decoration-line:underline;text-decoration-line:underline}.decoration-1{text-decoration-thickness:1px}.underline-offset-4{text-underline-offset:4px}.underline-offset-8{text-underline-offset:8px}.opacity-100{opacity:1}.opacity-30{opacity:0.3}.opacity-40{opacity:0.4}.opacity-50{opacity:0.5}.opacity-60{opacity:0.6}.opacity-70{opacity:0.7}.opacity-80{opacity:0.8}.opacity-90{opacity:0.9}.backdrop-blur-md{--tw-backdrop-blur:blur(12px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.transition{transition-property:color, background-color, border-color, fill, stroke, opacity, box-shadow, transform, filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-all{transition-property:all;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-opacity{transition-property:opacity;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.duration-300{transition-duration:300ms}.duration-500{transition-duration:500ms}.hover\:bg-black:hover{--tw-bg-opacity:1;background-color:rgb(0 0 0 / var(--tw-bg-opacity, 1))}.hover\:text-\[\#f5f3ee\]:hover{--tw-text-opacity:1;color:rgb(245 243 238 / var(--tw-text-opacity, 1))}.hover\:opacity-60:hover{opacity:0.6}@media (min-width: 768px){.md\:col-span-2{grid-column:span 2 / span 2}.md\:col-span-5{grid-column:span 5 / span 5}.md\:block{display:block}.md\:flex{display:flex}.md\:grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.md\:grid-cols-3{grid-template-columns:repeat(3, minmax(0, 1fr))}.md\:flex-row{flex-direction:row}.md\:items-end{align-items:flex-end}.md\:text-4xl{font-size:2.25rem;line-height:2.5rem}.md\:text-5xl{font-size:3rem;line-height:1}.md\:text-7xl{font-size:4.5rem;line-height:1}.md\:text-8xl{font-size:6rem;line-height:1}.md\:text-\[11vw\]{font-size:11vw}.md\:text-lg{font-size:1.125rem;line-height:1.75rem}}@media (min-width: 1024px){.lg\:col-span-5{grid-column:span 5 / span 5}.lg\:col-span-7{grid-column:span 7 / span 7}.lg\:grid-cols-12{grid-template-columns:repeat(12, minmax(0, 1fr))}.lg\:gap-12{gap:3rem}.lg\:gap-20{gap:5rem}.lg\:px-12{padding-left:3rem;padding-right:3rem}.lg\:py-10{padding-top:2.5rem;padding-bottom:2.5rem}.lg\:py-32{padding-top:8rem;padding-bottom:8rem}.lg\:text-6xl{font-size:3.75rem;line-height:1}.lg\:text-9xl{font-size:8rem;line-height:1}.lg\:text-\[9\.5vw\]{font-size:9.5vw}}</style></head>
+<body>
+
+<div class="grain"></div>
+<div class="cursor-dot" id="cursor" style="transform: translate(674px, -2px);"></div>
+
+<!-- NAV -->
+<nav class="fixed top-0 left-0 right-0 z-50 px-6 lg:px-12 py-6 backdrop-blur-md bg-[#f5f3ee]/70 border-b border-black/5">
+  <div class="flex items-center justify-between max-w-7xl mx-auto">
+    <a href="https://www.designarena.ai/chat/79240f05-7d52-4705-bacb-682cae5dff2c#" onclick="return false" class="serif text-2xl font-semibold">Alex<span class="opacity-40">.</span></a>
+    <div class="hidden md:flex items-center gap-10 text-sm">
+      <a href="https://www.designarena.ai/chat/79240f05-7d52-4705-bacb-682cae5dff2c#" onclick="return false" class="nav-link">Work</a>
+      <a href="https://www.designarena.ai/chat/79240f05-7d52-4705-bacb-682cae5dff2c#" onclick="return false" class="nav-link">About</a>
+      <a href="https://www.designarena.ai/chat/79240f05-7d52-4705-bacb-682cae5dff2c#" onclick="return false" class="nav-link">Services</a>
+      <a href="https://www.designarena.ai/chat/79240f05-7d52-4705-bacb-682cae5dff2c#" onclick="return false" class="nav-link">Contact</a>
+    </div>
+    <a href="https://www.designarena.ai/chat/79240f05-7d52-4705-bacb-682cae5dff2c#" onclick="return false" class="text-sm border border-black px-4 py-2 rounded-full hover:bg-black hover:text-[#f5f3ee] transition-all duration-300">Let's Talk</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="relative min-h-screen flex items-end px-6 lg:px-12 pb-20 pt-40 overflow-hidden">
+  <div class="blob absolute top-20 -right-32 w-[500px] h-[500px]"></div>
+  <div class="blob absolute -bottom-40 -left-20 w-[400px] h-[400px]"></div>
+  
+  <div class="relative max-w-7xl mx-auto w-full">
+    <div class="flex items-center gap-3 mb-8 reveal visible in is-visible">
+      <span class="w-2 h-2 bg-black rounded-full animate-pulse"></span>
+      <span class="text-sm tracking-widest uppercase opacity-60">Available for work — 2025</span>
+    </div>
+    
+    <h1 class="serif hero-headline text-[14vw] md:text-[11vw] lg:text-[9.5vw] font-medium reveal visible in is-visible">
+      Graphic<br>
+      <span class="italic font-normal opacity-90">Designer</span> &amp;<br>
+      Visual <span class="opacity-50">Thinker.</span>
+    </h1>
+    
+    <div class="mt-12 flex flex-col md:flex-row md:items-end justify-between gap-8 reveal">
+      <p class="max-w-md text-base md:text-lg opacity-70 leading-relaxed">
+        I'm <span class="font-medium opacity-100">Alex Morgan</span> — crafting bold brand identities, editorial design, and visual systems for forward-thinking studios and brands.
+      </p>
+      <div class="flex items-center gap-4 text-sm">
+        <div class="flex -space-x-3">
+          <div class="w-10 h-10 rounded-full bg-black"></div>
+          <div class="w-10 h-10 rounded-full bg-[#3a3a3a] border-2 border-[#f5f3ee]"></div>
+          <div class="w-10 h-10 rounded-full bg-[#6b6b6b] border-2 border-[#f5f3ee]"></div>
+        </div>
+        <div>
+          <div class="font-medium">50+ Happy Clients</div>
+          <div class="opacity-60 text-xs">Worldwide collaborations</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MARQUEE -->
+<section class="py-8 border-y border-black/10 bg-black text-[#f5f3ee] overflow-hidden">
+  <div class="marquee">
+    <div class="marquee-track ticker-text text-5xl md:text-7xl font-medium">
+      <span>Brand Identity</span><span class="opacity-30">✺</span>
+      <span class="italic opacity-60">Editorial Design</span><span class="opacity-30">✺</span>
+      <span>Typography</span><span class="opacity-30">✺</span>
+      <span class="italic opacity-60">Art Direction</span><span class="opacity-30">✺</span>
+      <span>Packaging</span><span class="opacity-30">✺</span>
+      <span class="italic opacity-60">Visual Systems</span><span class="opacity-30">✺</span>
+      <span>Brand Identity</span><span class="opacity-30">✺</span>
+      <span class="italic opacity-60">Editorial Design</span><span class="opacity-30">✺</span>
+      <span>Typography</span><span class="opacity-30">✺</span>
+      <span class="italic opacity-60">Art Direction</span><span class="opacity-30">✺</span>
+      <span>Packaging</span><span class="opacity-30">✺</span>
+      <span class="italic opacity-60">Visual Systems</span><span class="opacity-30">✺</span>
+    </div>
+  </div>
+</section>
+
+<!-- WORK -->
+<section id="work" class="px-6 lg:px-12 py-24 lg:py-32">
+  <div class="max-w-7xl mx-auto">
+    <div class="flex items-end justify-between mb-16 reveal">
+      <div>
+        <div class="text-xs tracking-widest uppercase opacity-60 mb-4">— Selected Work</div>
+        <h2 class="serif text-5xl md:text-7xl font-medium">Recent <span class="italic">projects</span></h2>
+      </div>
+      <a href="https://www.designarena.ai/chat/79240f05-7d52-4705-bacb-682cae5dff2c#" onclick="return false" class="hidden md:block text-sm underline underline-offset-4">View archive →</a>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-12">
+      <!-- Project 1 -->
+      <a href="https://www.designarena.ai/chat/79240f05-7d52-4705-bacb-682cae5dff2c#" onclick="return false" class="project-card reveal group col-span-1 md:col-span-2">
+        <div class="overflow-hidden rounded-lg bg-[#1a1a1a] aspect-[16/10] mb-6">
+          <div class="project-img w-full h-full flex items-center justify-center relative">
+            <svg viewBox="0 0 400 250" class="w-2/3 h-2/3 text-[#f5f3ee]">
+              <text x="200" y="140" text-anchor="middle" font-family="Fraunces, serif" font-size="80" font-weight="700" fill="currentColor">MAISON</text>
+              <text x="200" y="180" text-anchor="middle" font-family="Inter, sans-serif" font-size="14" letter-spacing="8" fill="currentColor" opacity="0.6">EST · 2024</text>
+              <circle cx="200" cy="80" r="20" fill="none" stroke="currentColor" stroke-width="1.5"></circle>
+            </svg>
+          </div>
+        </div>
+        <div class="flex items-start justify-between">
+          <div>
+            <h3 class="serif text-3xl md:text-4xl font-medium mb-2">Maison Noir — Identity</h3>
+            <p class="opacity-60 text-sm">Brand Identity · Packaging · 2024</p>
+          </div>
+          <span class="arrow text-2xl">↗</span>
+        </div>
+      </a>
+
+      <!-- Project 2 -->
+      <a href="https://www.designarena.ai/chat/79240f05-7d52-4705-bacb-682cae5dff2c#" onclick="return false" class="project-card reveal group">
+        <div class="overflow-hidden rounded-lg bg-[#ebe8e0] aspect-[4/5] mb-6">
+          <div class="project-img w-full h-full flex items-center justify-center">
+            <svg viewBox="0 0 300 400" class="w-full h-full">
+              <rect x="60" y="40" width="180" height="320" fill="#0a0a0a"></rect>
+              <text x="150" y="180" text-anchor="middle" font-family="Fraunces, serif" font-size="48" font-style="italic" fill="#f5f3ee">Echo</text>
+              <text x="150" y="230" text-anchor="middle" font-family="Inter, sans-serif" font-size="10" letter-spacing="4" fill="#f5f3ee" opacity="0.7">VOLUME 03</text>
+              <line x1="80" y1="60" x2="220" y2="60" stroke="#f5f3ee" stroke-width="1"></line>
+              <line x1="80" y1="340" x2="220" y2="340" stroke="#f5f3ee" stroke-width="1"></line>
+            </svg>
+          </div>
+        </div>
+        <div class="flex items-start justify-between">
+          <div>
+            <h3 class="serif text-2xl font-medium mb-2">Echo Magazine</h3>
+            <p class="opacity-60 text-sm">Editorial · Print · 2024</p>
+          </div>
+          <span class="arrow text-xl">↗</span>
+        </div>
+      </a>
+
+      <!-- Project 3 -->
+      <a href="https://www.designarena.ai/chat/79240f05-7d52-4705-bacb-682cae5dff2c#" onclick="return false" class="project-card reveal group">
+        <div class="overflow-hidden rounded-lg bg-[#0a0a0a] aspect-[4/5] mb-6">
+          <div class="project-img w-full h-full flex items-center justify-center">
+            <svg viewBox="0 0 300 400" class="w-full h-full text-[#f5f3ee]">
+              <circle cx="150" cy="200" r="100" fill="none" stroke="currentColor" stroke-width="1"></circle>
+              <circle cx="150" cy="200" r="60" fill="none" stroke="currentColor" stroke-width="1"></circle>
+              <circle cx="150" cy="200" r="20" fill="currentColor"></circle>
+              <text x="150" y="340" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" letter-spacing="6" fill="currentColor">ORBIT STUDIO</text>
+            </svg>
+          </div>
+        </div>
+        <div class="flex items-start justify-between">
+          <div>
+            <h3 class="serif text-2xl font-medium mb-2">Orbit Studio</h3>
+            <p class="opacity-60 text-sm">Visual Identity · 2024</p>
+          </div>
+          <span class="arrow text-xl">↗</span>
+        </div>
+      </a>
+
+      <!-- Project 4 -->
+      <a href="https://www.designarena.ai/chat/79240f05-7d52-4705-bacb-682cae5dff2c#" onclick="return false" class="project-card reveal group">
+        <div class="overflow-hidden rounded-lg bg-[#f5f3ee] border border-black/10 aspect-[4/5] mb-6">
+          <div class="project-img w-full h-full flex items-center justify-center">
+            <svg viewBox="0 0 300 400" class="w-full h-full">
+              <text x="150" y="180" text-anchor="middle" font-family="Fraunces, serif" font-size="100" font-weight="800" fill="#0a0a0a">B/</text>
+              <text x="150" y="240" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" letter-spacing="5" fill="#0a0a0a">BLANC COFFEE</text>
+              <line x1="100" y1="280" x2="200" y2="280" stroke="#0a0a0a"></line>
+              <text x="150" y="310" text-anchor="middle" font-family="Inter, sans-serif" font-size="9" letter-spacing="3" fill="#0a0a0a" opacity="0.6">ROASTED · BREWED · 2024</text>
+            </svg>
+          </div>
+        </div>
+        <div class="flex items-start justify-between">
+          <div>
+            <h3 class="serif text-2xl font-medium mb-2">Blanc Coffee Co.</h3>
+            <p class="opacity-60 text-sm">Branding · Packaging · 2024</p>
+          </div>
+          <span class="arrow text-xl">↗</span>
+        </div>
+      </a>
+
+      <!-- Project 5 -->
+      <a href="https://www.designarena.ai/chat/79240f05-7d52-4705-bacb-682cae5dff2c#" onclick="return false" class="project-card reveal group">
+        <div class="overflow-hidden rounded-lg bg-[#2a2a2a] aspect-[4/5] mb-6">
+          <div class="project-img w-full h-full flex items-center justify-center">
+            <svg viewBox="0 0 300 400" class="w-full h-full text-[#f5f3ee]">
+              <rect x="50" y="100" width="200" height="200" fill="none" stroke="currentColor" stroke-width="1"></rect>
+              <text x="150" y="180" text-anchor="middle" font-family="Fraunces, serif" font-size="36" font-style="italic" fill="currentColor">silhouette</text>
+              <text x="150" y="220" text-anchor="middle" font-family="Inter, sans-serif" font-size="10" letter-spacing="4" fill="currentColor" opacity="0.7">A FASHION FILM</text>
+              <text x="150" y="370" text-anchor="middle" font-family="Inter, sans-serif" font-size="9" letter-spacing="3" fill="currentColor" opacity="0.5">DIR. A. MORGAN</text>
+            </svg>
+          </div>
+        </div>
+        <div class="flex items-start justify-between">
+          <div>
+            <h3 class="serif text-2xl font-medium mb-2">Silhouette Film</h3>
+            <p class="opacity-60 text-sm">Art Direction · Poster · 2023</p>
+          </div>
+          <span class="arrow text-xl">↗</span>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="px-6 lg:px-12 py-24 lg:py-32 bg-[#ebe8e0]">
+  <div class="max-w-7xl mx-auto">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-20">
+      <div class="lg:col-span-5 reveal">
+        <div class="aspect-[4/5] bg-black rounded-lg overflow-hidden relative">
+          <div class="absolute inset-0 flex items-center justify-center">
+            <svg viewBox="0 0 200 250" class="w-2/3 text-[#f5f3ee]/30">
+              <circle cx="100" cy="90" r="40" fill="currentColor"></circle>
+              <path d="M 40 220 Q 100 140, 160 220 Z" fill="currentColor"></path>
+            </svg>
+          </div>
+          <div class="absolute bottom-6 left-6 text-[#f5f3ee]">
+            <div class="serif text-2xl">Alex Morgan</div>
+            <div class="text-xs opacity-60 tracking-widest uppercase">Designer · Berlin</div>
+          </div>
+        </div>
+      </div>
+      
+      <div class="lg:col-span-7 reveal">
+        <div class="text-xs tracking-widest uppercase opacity-60 mb-4">— About</div>
+        <h2 class="serif text-4xl md:text-5xl lg:text-6xl font-medium mb-10 leading-tight">
+          I design <span class="italic">timeless</span> brands that <span class="italic">resonate</span>.
+        </h2>
+        <div class="space-y-6 text-base md:text-lg opacity-80 leading-relaxed">
+          <p>
+            For over <span class="font-medium">8 years</span>, I've collaborated with founders, studios, and cultural institutions to shape brands that feel as good as they look. My approach blends rigorous typography, careful art direction, and a love for monochromatic systems.
+          </p>
+          <p>
+            Currently based in <span class="font-medium">Berlin</span>, working with clients across Europe, the US, and Japan. When I'm not designing, you'll find me collecting vintage type specimens or developing film in my darkroom.
+          </p>
+        </div>
+        
+        <div class="grid grid-cols-3 gap-6 mt-12 pt-12 border-t border-black/10">
+          <div>
+            <div class="serif text-4xl md:text-5xl font-medium">8+</div>
+            <div class="text-xs opacity-60 mt-2 uppercase tracking-wider">Years experience</div>
+          </div>
+          <div>
+            <div class="serif text-4xl md:text-5xl font-medium">120</div>
+            <div class="text-xs opacity-60 mt-2 uppercase tracking-wider">Projects shipped</div>
+          </div>
+          <div>
+            <div class="serif text-4xl md:text-5xl font-medium">14</div>
+            <div class="text-xs opacity-60 mt-2 uppercase tracking-wider">Awards won</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services" class="px-6 lg:px-12 py-24 lg:py-32">
+  <div class="max-w-7xl mx-auto">
+    <div class="mb-16 reveal">
+      <div class="text-xs tracking-widest uppercase opacity-60 mb-4">— Services</div>
+      <h2 class="serif text-5xl md:text-7xl font-medium">What I <span class="italic">do</span></h2>
+    </div>
+    
+    <div class="border-t border-black/10">
+      <div class="service-row group border-b border-black/10 py-8 lg:py-10 grid grid-cols-12 gap-4 items-center reveal cursor-pointer hover:bg-black hover:text-[#f5f3ee] transition-all duration-500 px-4 -mx-4 rounded-lg">
+        <div class="col-span-1 serif text-xl opacity-40">01</div>
+        <div class="col-span-11 md:col-span-5 serif text-3xl md:text-4xl font-medium">Brand Identity</div>
+        <div class="hidden md:block col-span-5 text-sm opacity-70">Logo systems, visual language, brand guidelines and the foundation that makes brands unforgettable.</div>
+        <div class="col-span-1 text-right text-2xl">→</div>
+      </div>
+      <div class="service-row group border-b border-black/10 py-8 lg:py-10 grid grid-cols-12 gap-4 items-center reveal cursor-pointer hover:bg-black hover:text-[#f5f3ee] transition-all duration-500 px-4 -mx-4 rounded-lg">
+        <div class="col-span-1 serif text-xl opacity-40">02</div>
+        <div class="col-span-11 md:col-span-5 serif text-3xl md:text-4xl font-medium italic">Editorial Design</div>
+        <div class="hidden md:block col-span-5 text-sm opacity-70">Magazines, books, and publications crafted with editorial precision and typographic care.</div>
+        <div class="col-span-1 text-right text-2xl">→</div>
+      </div>
+      <div class="service-row group border-b border-black/10 py-8 lg:py-10 grid grid-cols-12 gap-4 items-center reveal cursor-pointer hover:bg-black hover:text-[#f5f3ee] transition-all duration-500 px-4 -mx-4 rounded-lg">
+        <div class="col-span-1 serif text-xl opacity-40">03</div>
+        <div class="col-span-11 md:col-span-5 serif text-3xl md:text-4xl font-medium">Packaging</div>
+        <div class="hidden md:block col-span-5 text-sm opacity-70">Tactile, considered packaging design — from concept to production-ready files.</div>
+        <div class="col-span-1 text-right text-2xl">→</div>
+      </div>
+      <div class="service-row group border-b border-black/10 py-8 lg:py-10 grid grid-cols-12 gap-4 items-center reveal cursor-pointer hover:bg-black hover:text-[#f5f3ee] transition-all duration-500 px-4 -mx-4 rounded-lg">
+        <div class="col-span-1 serif text-xl opacity-40">04</div>
+        <div class="col-span-11 md:col-span-5 serif text-3xl md:text-4xl font-medium italic">Art Direction</div>
+        <div class="hidden md:block col-span-5 text-sm opacity-70">Creative direction for campaigns, photoshoots, and cohesive visual storytelling.</div>
+        <div class="col-span-1 text-right text-2xl">→</div>
+      </div>
+      <div class="service-row group border-b border-black/10 py-8 lg:py-10 grid grid-cols-12 gap-4 items-center reveal cursor-pointer hover:bg-black hover:text-[#f5f3ee] transition-all duration-500 px-4 -mx-4 rounded-lg">
+        <div class="col-span-1 serif text-xl opacity-40">05</div>
+        <div class="col-span-11 md:col-span-5 serif text-3xl md:text-4xl font-medium">Typography</div>
+        <div class="hidden md:block col-span-5 text-sm opacity-70">Custom letterforms, wordmarks, and bespoke type solutions for distinct brands.</div>
+        <div class="col-span-1 text-right text-2xl">→</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIAL -->
+<section class="px-6 lg:px-12 py-24 lg:py-32 bg-black text-[#f5f3ee]">
+  <div class="max-w-5xl mx-auto text-center reveal">
+    <div class="text-6xl serif italic opacity-40 mb-8">"</div>
+    <blockquote class="serif text-3xl md:text-5xl font-medium leading-tight mb-12">
+      Working with Alex transformed our brand. <span class="italic opacity-70">His attention to detail and thoughtful approach to design</span> elevated everything we put out into the world.
+    </blockquote>
+    <div class="flex items-center justify-center gap-4">
+      <div class="w-12 h-12 rounded-full bg-[#f5f3ee]/20"></div>
+      <div class="text-left">
+        <div class="font-medium">Sarah Chen</div>
+        <div class="text-sm opacity-60">Founder · Maison Noir</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="px-6 lg:px-12 py-24 lg:py-32">
+  <div class="max-w-7xl mx-auto">
+    <div class="text-center reveal">
+      <div class="text-xs tracking-widest uppercase opacity-60 mb-6">— Get in touch</div>
+      <h2 class="serif text-6xl md:text-8xl lg:text-9xl font-medium leading-none mb-12">
+        Let's create<br><span class="italic">something</span> bold.
+      </h2>
+      <a href="https://www.designarena.ai/chat/79240f05-7d52-4705-bacb-682cae5dff2c#" onclick="return false" class="serif text-3xl md:text-5xl underline underline-offset-8 decoration-1 hover:opacity-60 transition-opacity">
+        hello@alexmorgan.design
+      </a>
+      
+      <div class="mt-20 grid grid-cols-1 md:grid-cols-3 gap-8 max-w-3xl mx-auto text-left">
+        <div>
+          <div class="text-xs tracking-widest uppercase opacity-60 mb-3">Studio</div>
+          <div class="serif text-lg">Berlin, Germany</div>
+          <div class="text-sm opacity-60">Mitte · 10115</div>
+        </div>
+        <div>
+          <div class="text-xs tracking-widest uppercase opacity-60 mb-3">Follow</div>
+          <div class="space-y-1">
+            <div><a href="https://www.designarena.ai/chat/79240f05-7d52-4705-bacb-682cae5dff2c#" onclick="return false" class="serif text-lg hover:opacity-60 transition">Instagram ↗</a></div>
+            <div><a href="https://www.designarena.ai/chat/79240f05-7d52-4705-bacb-682cae5dff2c#" onclick="return false" class="serif text-lg hover:opacity-60 transition">Behance ↗</a></div>
+            <div><a href="https://www.designarena.ai/chat/79240f05-7d52-4705-bacb-682cae5dff2c#" onclick="return false" class="serif text-lg hover:opacity-60 transition">Are.na ↗</a></div>
+          </div>
+        </div>
+        <div>
+          <div class="text-xs tracking-widest uppercase opacity-60 mb-3">Hours</div>
+          <div class="serif text-lg">Mon — Fri</div>
+          <div class="text-sm opacity-60">09:00 — 18:00 CET</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="px-6 lg:px-12 py-10 border-t border-black/10">
+  <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-4 text-sm opacity-60">
+    <div>© 2025 Alex Morgan. All rights reserved.</div>
+    <div class="serif italic">Crafted with care in Berlin.</div>
+  </div>
+</footer>
+
+<script>
+  // Reveal on scroll
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('visible');
+      }
+    });
+  }, { threshold: 0.12 });
+  document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+  // Custom cursor
+  const cursor = document.getElementById('cursor');
+  document.addEventListener('mousemove', (e) => {
+    cursor.style.transform = `translate(${e.clientX - 4}px, ${e.clientY - 4}px)`;
+  });
+  document.querySelectorAll('a, button, .project-card, .service-row').forEach(el => {
+    el.addEventListener('mouseenter', () => cursor.style.transform += ' scale(3)');
+    el.addEventListener('mouseleave', () => cursor.style.transform = cursor.style.transform.replace(' scale(3)', ''));
+  });
+</script>
+
+
+<script>
+(function() {
+    function triggerReveals() {
+        document.querySelectorAll('.reveal').forEach(function(el) {
+            var rect = el.getBoundingClientRect();
+            if (rect.top < window.innerHeight && rect.bottom > 0) {
+                el.classList.add('in', 'is-visible');
+            }
+        });
+    }
+    // Trigger on load and after a short delay to catch timing issues
+    if (document.readyState === 'complete') {
+        triggerReveals();
+        setTimeout(triggerReveals, 100);
+    } else {
+        window.addEventListener('load', function() {
+            triggerReveals();
+            setTimeout(triggerReveals, 100);
+        });
+    }
+})();
+</script>
+</body></html>
